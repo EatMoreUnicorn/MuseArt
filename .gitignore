@@ -1,0 +1,11 @@
+# Downloaded/converted audio
+downloaded_song.*
+# Local ffmpeg copy (large binaries, over GitHub's 100 MB limit; see README)
+ffmpeg/
+ffmpeg-*/
+*.exe
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
